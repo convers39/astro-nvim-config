@@ -1,8 +1,10 @@
+
+
 ## AstroNvim
 
 Configuration for [AstroNvim](https://astronvim.github.io/)
 
-Dependencies may required for some functionalities to work properly, check the **Requirements** section in the official documentation.
+Dependencies may be required for some functionalities to work properly, check the **Requirements** section in the official documentation.
 
 ## Installation
 
